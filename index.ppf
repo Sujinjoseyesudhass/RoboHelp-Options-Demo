@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ppfml version="2.00" project="Demo_of_Options_in_RoboHelp" type="4">
+  <contextmap>
+    
+  </contextmap>
+  <topiclist defaulttopic="Dropdown_&amp;_Expanding_Text.htm">
+    
+    <topic>
+      First_Topic.htm
+    </topic>
+    
+    <topic>
+      Topic_Layout_for_Header_and_footer.htm
+    </topic>
+    
+    <topic>
+      Dropdown_&amp;_Expanding_Text.htm
+    </topic>
+    
+    <topic>
+      User_Defined_Variable_and_Snippets.htm
+    </topic>
+    
+    <topic>
+      Insert_Multimedia.htm
+    </topic>
+    
+    <topic>
+      Image_Mapping.htm
+    </topic>
+    
+    <topic>
+      Conditional_Tags.htm
+    </topic>
+    
+    <topic>
+      Apply_skins.htm
+    </topic>
+    
+    <topic>
+      Related_Topics.htm
+    </topic>
+    
+  </topiclist>
+  <filenamemap>
+    <filenameentry moniker="wh_languagetype">
+      <filename>
+        en_US
+      </filename>
+    </filenameentry>
+    <filenameentry moniker="wh_stoplist">
+      <filename>
+        whxdata/stopwords.xml
+      </filename>
+    </filenameentry>
+    <filenameentry moniker="startpage">
+      <filename>
+        index.htm
+      </filename>
+    </filenameentry>
+        
+  </filenamemap>
+</ppfml>
